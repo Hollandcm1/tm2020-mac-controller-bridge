@@ -3,6 +3,7 @@ import Foundation
 import GameController
 import Darwin
 
+setbuf(stdout, nil)
 let PORT: UInt16 = 28900
 let sock = socket(AF_INET, SOCK_DGRAM, 0)
 var addr = sockaddr_in()
